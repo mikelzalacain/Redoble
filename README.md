@@ -4,10 +4,10 @@ De **MP3 a partitura de batería**. Detecta bombo, caja, charles, toms y platos,
 
 El análisis corre en tu PC: el audio no se sube a ningún servidor.
 
-- Repositorio: **https://github.com/mikelzalacain/redoble**
-- Vista previa: **https://mikelzalacain.github.io/redoble/**
+- Repositorio: **https://github.com/mikelzalacain/Redoble**
+- Vista previa: **https://mikelzalacain.github.io/Redoble/**
 
-En Cursor del PC: **Clone repo** → pega `https://github.com/mikelzalacain/redoble.git`
+En Cursor del PC: **Clone repo** → pega `https://github.com/mikelzalacain/Redoble.git`
 
 ## Local
 

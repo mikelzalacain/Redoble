@@ -7,11 +7,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mikelzalacain/redoble.git"
+    "url": "https://github.com/mikelzalacain/Redoble.git"
   },
-  "homepage": "https://mikelzalacain.github.io/redoble/",
+  "homepage": "https://mikelzalacain.github.io/Redoble/",
   "bugs": {
-    "url": "https://github.com/mikelzalacain/redoble/issues"
+    "url": "https://github.com/mikelzalacain/Redoble/issues"
   },
   "keywords": [
     "drums",
