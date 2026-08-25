@@ -2,10 +2,32 @@
   "name": "redoble",
   "version": "0.1.0",
   "private": true,
+  "description": "De MP3 a partitura de batería: transcribe bombo, caja, charles, toms y platos en el navegador.",
+  "author": "Mikel Zalacain",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mikelzalacain/redoble.git"
+  },
+  "homepage": "https://mikelzalacain.github.io/redoble/",
+  "bugs": {
+    "url": "https://github.com/mikelzalacain/redoble/issues"
+  },
+  "keywords": [
+    "drums",
+    "batería",
+    "partitura",
+    "mp3",
+    "transcription",
+    "midi"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev": "next dev --port 43147 --hostname 127.0.0.1",
     "build": "next build",
-    "start": "next start --port 43147 --hostname 127.0.0.1",
+    "start": "npx --yes serve out -l 43147",
     "lint": "eslint"
   },
   "dependencies": {
